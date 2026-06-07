@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js"></script>
+  </head>
+  <body>
+    <div class="griglia">
+      <div class="casella" onclick="manageBattle(this, 1)">
+        <p class="paragraf"></p>
+      </div>
+      <div class="casella" onclick="manageBattle(this, 2)">
+        <p class="paragraf"></p>
+      </div>
+      <div class="casella" onclick="manageBattle(this, 3)">
+        <p class="paragraf"></p>
+      </div>
+      <div class="casella" onclick="manageBattle(this, 4)">
+        <p class="paragraf"></p>
+      </div>
+      <div
+        class="casella"
+        onclick="
+          manageBattle(this, 5);
+          controlloVittoriaPlayer1();
+          controlloVittoriaPlayer2();
+        "
+      >
+        <p class="paragraf"></p>
+      </div>
+      <div class="casella" onclick="manageBattle(this, 6)">
+        <p class="paragraf"></p>
+      </div>
+      <div class="casella" onclick="manageBattle(this, 7)">
+        <p class="paragraf"></p>
+      </div>
+      <div class="casella" onclick="manageBattle(this, 8)">
+        <p class="paragraf"></p>
+      </div>
+      <div class="casella" onclick="manageBattle(this, 9)">
+        <p class="paragraf"></p>
+      </div>
+    </div>
+
+    <div class="punteggio">
+      <h1>Giocatore 1:<span id="Player1">0</span></h1>
+      <h1>Risultato :<span id="Risultato">INIZIO</span></h1>
+      <h1>Giocatore 2 :<span id="Player2">0</span></h1>
+    </div>
+  </body>
+</html>
